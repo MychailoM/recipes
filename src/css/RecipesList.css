@@ -1,0 +1,70 @@
+.list-container {
+  flex: 1;
+  padding: 2rem;
+  background-color: #fffdf6;
+  
+}
+
+.searchForm {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-family: 'Roboto', sans-serif;
+}
+
+.searchButton {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #f68b1e;
+  color: white;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.searchButton:hover {
+  background-color: #d35400;
+}
+
+.recipeList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+.loadMoreButton {
+  margin-top: 2rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #f68b1e;
+  color: white;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.loadMoreButton:hover {
+  background-color: #d35400;
+}
+
+@media (max-width: 767px) {
+  .recipeList {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .recipeList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

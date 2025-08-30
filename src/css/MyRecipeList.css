@@ -1,0 +1,70 @@
+.myRecipeContainer {
+  flex: 1;
+  padding: 2rem;
+  background-color: #fffdf6;
+  justify-content: center;
+}
+
+.controlContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+
+.addRecipeBtn {
+  padding: 0.6rem 1.2rem;
+  background-color: #f68b1e;
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  transition: 0.3s;
+}
+
+.addRecipeBtn:hover {
+  background-color: #d35400;
+}
+
+.myRecipeTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.8rem;
+  margin: 0;
+  color: #333;
+}
+
+.searchMyRecipe {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+  flex: 1;
+}
+
+.recipesList {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 767px) {
+  .controlContainer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .recipesList {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .recipeList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,59 @@
+.recipeModalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.recipeModalContent {
+  background-color: #fffdf6;
+  padding: 2rem;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.recipeModalTitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.recipeModalInputName,
+.recipeModalTextareaIngredients,
+.recipeModalTextareaInstruction {
+  width: 100%;
+  padding: 0.6rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ccc;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+}
+
+.recipeModalButtonSave {
+  padding: 0.6rem 1.2rem;
+  background-color: #f68b1e;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.recipeModalButtonSave:hover {
+  background-color: #d35400;
+}
+
+@media (max-width: 767px) {
+  .recipeModalContent {
+    padding: 1rem;
+  }
+}
